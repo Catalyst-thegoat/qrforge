@@ -1,8 +1,12 @@
 {
-  "name": "qr-generator",
+  "name": "qrforge",
   "version": "1.0.0",
+  "description": "Beautiful QR code generator with custom colors and styles",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
   }
 }
